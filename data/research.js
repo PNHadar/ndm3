@@ -57,7 +57,7 @@ window.groups = [
 window.teams = [
   {
     id: 'epilepsy-neuromodulation', name: 'Epilepsy & Neuromodulation', groups: ['epilepsy','stimulation'],
-    labs: ['cash','paulk','salami','zelmann'], art: 'brain',
+    labs: ['cash','paulk','salami','zelmann','hadar'], art: 'brain',
     focus: 'Can the sequence of activity across a seizure network help identify when and where to stimulate?',
     intro: 'The team combines recordings from the epilepsy monitoring unit with responses to electrical stimulation. Comparing spontaneous and evoked activity helps us study how seizure pathways vary between events and between people.',
     papers: ['40404918','39052021','39143083']

@@ -59,6 +59,8 @@ function check(){
     if(list===teams)assert(g.labs.every(getLab))
     paths.set((list===teams?'teams/':'research/')+g.id,researchDetail(g,list===teams))
   }
+  assert(paths.get('teams/epilepsy-neuromodulation').includes('href="#labs/hadar"'), 'Missing Hadar Lab on the team page')
+  assert(paths.get('labs/hadar').includes('href="#teams/epilepsy-neuromodulation"'), 'Missing Epilepsy & Neuromodulation on the Hadar Lab page')
   for(const [key,html] of paths){
     assert.equal((html.match(/<h1>/g)||[]).length,1,key)
     assert(!html.includes('undefined'),key)
